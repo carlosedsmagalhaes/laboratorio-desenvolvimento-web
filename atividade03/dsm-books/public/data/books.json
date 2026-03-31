@@ -1,0 +1,42 @@
+[
+  {
+    "semester": 1,
+    "course": "Algoritmos e Lógica de Programação",
+    "title": "Algoritmos",
+    "author": "CORMEN, T. H. et al.",
+    "publisher": "Campus",
+    "year": 2012
+  },
+  {
+    "semester": 1,
+    "course": "Algoritmos e Lógica de Programação",
+    "title": "Algoritmos: Lógica para desenvolvimento de programação",
+    "author": "MANZANO, J. A. N. G.; OLIVEIRA, J. F.",
+    "publisher": "Érica",
+    "year": 2009
+  },
+  {
+    "semester": 2,
+    "course": "Estrutura de Dados",
+    "title": "Estruturas de Dados e Seus Algoritmos",
+    "author": "SZWARCFITER, J. L.; MARKENZON, L.",
+    "publisher": "LTC",
+    "year": 2010
+  },
+  {
+    "semester": 3,
+    "course": "Desenvolvimento Web II",
+    "title": "React Design Patterns and Best Practices",
+    "author": "Michele Bertoli",
+    "publisher": "Packt Publishing",
+    "year": 2017
+  },
+  {
+    "semester": 2,
+    "course": "Engenharia de Software I",
+    "title": "Engenharia de Software: Uma Abordagem Profissional",
+    "author": "Roger Pressman",
+    "publisher": "McGraw Hill",
+    "year": 2016
+  }
+]
